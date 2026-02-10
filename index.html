@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Modern Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <div class="logo">DevSite</div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="login.html" class="btn">Login</a></li>
+        </ul>
+    </nav>
+</header>
+<section id="home" class="hero">
+    <h1 id="welcomeMessage">Welcome to DevSite</h1>
+    <p>Modern Responsive Website with HTML, CSS & JavaScript</p>
+    <button onclick="scrollToSection('services')">Explore</button>
+    <button onclick="logout()" style="margin-top:15px;">Logout</button>
+</section>
+
+
+<section id="services" class="cards-section">
+    <h2>Our Services</h2>
+    <div class="cards-container">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Modern and responsive designs.</p>
+        </div>
+        <div class="card">
+            <h3>Development</h3>
+            <p>Clean and optimized code.</p>
+        </div>
+        <div class="card">
+            <h3>SEO</h3>
+            <p>Improve search ranking.</p>
+        </div>
+        <div class="card">
+            <h3>UI/UX</h3>
+            <p>Great user experience.</p>
+        </div>
+    </div>
+</section>
+
+<section id="projects" class="cards-section dark">
+    <h2>Projects</h2>
+    <div class="cards-container">
+        <div class="card large">Project 1</div>
+        <div class="card large">Project 2</div>
+        <div class="card large">Project 3</div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 DevSite | All Rights Reserved</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
